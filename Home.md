@@ -12,17 +12,17 @@ These messages displayed in a dedicated panel that can be opened from `Window > 
 
 `Message Log` C++ details can be found [here](https://unrealcommunity.wiki/message-log-4wzqj97j).
 
-### Message 
+### Message Object
 
 `Message` constructed with `Create Log Message` or `Create Simple Log Message` functions. 
 
 Returned Object represents a single message prototype that can be filled with tokens or slots.
 
-### Token 
+### Message Token
 
 `Tokens` constructed with a wide range of `Make*Token` factory functions. Each constructed token can be added to a message object with `AddToken` or `AddTokens` call or via additional pins of `Create Log Message`.
 
-### Print
+### Displaying Messages
 
 After message object is constructed and filled with tokens it has to be printed to log. This is done with `Show` and `ShowAndPrint` functions. 
 
