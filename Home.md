@@ -10,6 +10,8 @@ Each `Message` is a sequence of one or more `Tokens` that contain various payloa
 
 These messages displayed in a dedicated panel that can be opened from `Window > Developer Tool > Message Log` menu.
 
+`Message Log` C++ details can be found [here](https://unrealcommunity.wiki/message-log-4wzqj97j).
+
 ### Message 
 
 `Message` constructed with `Create Log Message` or `Create Simple Log Message` function. 
