@@ -14,13 +14,13 @@ These messages displayed in a dedicated panel that can be opened from `Window > 
 
 ### Message 
 
-`Message` constructed with `Create Log Message` or `Create Simple Log Message` function. 
+`Message` constructed with `Create Log Message` or `Create Simple Log Message` functions. 
 
-Object returned as result represents a single message prototype that can be filled with tokens or slots.
+Returned Object represents a single message prototype that can be filled with tokens or slots.
 
 ### Token 
 
-`Tokens` constructed with a range of `Make*Token` factory functions. Each constructed token can be added to a message object with `AddToken` or `AddTokens` call.
+`Tokens` constructed with a wide range of `Make*Token` factory functions. Each constructed token can be added to a message object with `AddToken` or `AddTokens` call or via additional pins of `Create Log Message`.
 
 ### Print
 
