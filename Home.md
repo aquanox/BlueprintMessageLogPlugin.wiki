@@ -1,3 +1,5 @@
+## Blueprint Message Log Plugin
+
 Welcome to the BlueprintMessageLogPlugin wiki! Check navigation on right side.
 
 ## Overview
